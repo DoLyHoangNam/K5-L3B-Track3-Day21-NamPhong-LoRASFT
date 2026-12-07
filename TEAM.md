@@ -4,17 +4,17 @@ Tên nhóm: NamPhong · Lớp: L3B · Repo: K5-L3B-Track3-Day21-NamPhong-LoRASFT
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | Đỗ Lý Hoàng Nam (trưởng nhóm) | [điền MSSV] | CP3 (So sánh + Regression), CP4 (Export GGUF), tổng hợp & kiểm tra nộp bài | [có / chưa] |
-| 2 | Hoàng Thế Phong | 2A202603832 | CP1 (Mask audit), CP2 (Lọc dữ liệu + Train LoRA), lưu & chia sẻ adapter | [có / chưa] |
+| 1 | Đỗ Lý Hoàng Nam (trưởng nhóm) | 2A202603777 | CP3 (So sánh + Regression), CP4 (Export GGUF), tổng hợp & kiểm tra nộp bài | chưa |
+| 2 | Hoàng Thế Phong | 2A202603832 | CP1 (Mask audit), CP2 (Lọc dữ liệu + Train LoRA), lưu & chia sẻ adapter | chưa |
 
 # Cá nhân
 
 Mỗi thành viên có một mục, đặt tên theo mẫu `## HoVaTen-MSSV` (không dấu).
 
-## DoLyHoangNam-[điền MSSV]
+## DoLyHoangNam-2A202603777
 
 - Checkpoint đã làm: CP3, CP4
-- Đã làm gì: [Nam cập nhật 2–3 câu sau khi hoàn thành CP3, CP4 và tổng hợp báo cáo]
+- Đã làm gì: Tiếp nhận adapter `adapters/n21-lora` từ Phong và thực hiện CP3 trên Colab T4 (`steps/3_compare.py`) để so sánh công bằng base (`zero`/`few`) vs adapted (`zero`) trên cùng dev task IDs cùng regression check trên contract `sql`. Thực hiện CP4 (`steps/4_export.py --limit 30`) để merge LoRA, chuyển đổi GGUF (f16, Q8_0, Q4_K_M), kiểm tra round-trip, tải file GGUF lên Google Drive, hoàn thiện §3–§5 của `submission/REPORT.md`, gộp kết quả, chạy `verify.py` và push bản nộp cuối.
 - Đóng góp: 50%
 
 ## HoangThePhong-2A202603832
